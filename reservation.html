@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réservation Ticket</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body class="bg-gray-100 font-sans">
+
+    <div class="max-w-xl mx-auto mt-10 bg-white shadow-md rounded-lg p-6">
+
+        <form class="space-y-4">
+
+            <div class="grid md:grid-cols-2 gap-4">
+
+                <div>
+                    <label for="nom" class="block mb-1">Nom complet :</label>
+                    <input required type="text" name="nom" id="nom" class="w-full border rounded-md p-2">
+                </div>
+
+                <div>
+                    <label for="email" class="block mb-1">Email :</label>
+                    <input required type="email" name="email" id="email" class="w-full border rounded-md p-2">
+                </div>
+
+            </div>
+
+            <div>
+                <label for="phone" class="block mb-1">Numéro de téléphone :</label>
+                <input required type="tel" name="phone" id="phone" class="w-full border rounded-md p-2">
+            </div>
+
+            <div>
+                <label for="match" class="block mb-1">Match :</label>
+                <select id="match" class="w-full border rounded-md p-2">
+                    <option>FC VOID vs Raja Club — 15/03/2025</option>
+                    <option>FC VOID vs Wydad AC — 22/03/2025</option>
+                    <option>FC VOID vs AS FAR — 05/04/2025</option>
+                </select>
+            </div>
+
+            <div>
+                <p class="mb-2">Tribune :</p>
+
+                <div class="flex gap-4">
+                    <label class="flex items-center gap-1">
+                        <input required type="radio" name="tribune">
+                        Tribune
+                    </label>
+
+                    <label class="flex items-center gap-1">
+                        <input required type="radio" name="tribune">
+                        Virage
+                    </label>
+
+                    <label class="flex items-center gap-1">
+                        <input required type="radio" name="tribune">
+                        Pelouse
+                    </label>
+                </div>
+
+            </div>
+
+            <div>
+                <label for="ticket" class="block mb-1">Numéro de ticket :</label>
+                <input required type="number" name="ticket" id="ticket" min="0" max="10"
+                    class="w-full border rounded-md p-2">
+            </div>
+
+            <div>
+                <label for="commentaire" class="block mb-1">Commentaire :</label>
+                <textarea name="commentaire" id="commentaire" class="w-full border rounded-md p-2"></textarea>
+            </div>
+
+            <div class="flex items-center gap-2">
+                <input required type="checkbox" name="loi" id="loi">
+                <label for="loi">J'accepte les conditions générales</label>
+            </div>
+
+            <button type="submit" class="w-full bg-green-600 text-white p-2 rounded-md hover:bg-green-700">
+                Réserver mon ticket
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+<script src="app.js"></script>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TicketMatch</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body class="bg-gray-100 font-sans">
+
+    <header class="bg-green-600 text-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between items-center h-16">
+
+                <h2 class="text-xl font-bold">TicketMatch</h2>
+
+                <button id="menu-btn" class="md:hidden">☰</button>
+
+                <nav id="menu" class="hidden md:flex space-x-6">
+                    <a href="#" class="hover:text-gray-200">Accueil</a>
+                    <a href="#" class="hover:text-gray-200">Matchs</a>
+                    <a href="#" class="hover:text-gray-200">Mes Réservations</a>
+                </nav>
+
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto mt-8 px-4 space-y-8">
+
+        <div>
+            Réservations totales : <span id="compteur">0</span>
+        </div>
+
+        <section id="prochain_match" class="bg-white shadow-md rounded-lg p-6 border-l-4 border-red-500">
+            <h2 class="text-xl font-bold mb-4">Prochain match</h2>
+        </section>
+
+        <section class="bg-white shadow-md rounded-lg p-6">
+            <h2 class="text-xl font-bold mb-3">À propos du club</h2>
+
+            <p class="text-gray-700">
+                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Laborum quos eaque et quae dolorem,
+                cumque, ullam id enim soluta fugiat velit, dignissimos tempore eum beatae maxime libero ab ex iusto
+                ducimus?
+                Explicabo voluptatum voluptatibus quaerat, incidunt nesciunt consequatur eius molestias.
+            </p>
+
+        </section>
+
+        <section class="bg-white shadow-md rounded-lg p-6">
+
+            <form>
+
+                <label class="block mb-2">Match :</label>
+
+                <select id="match" class="border p-2 rounded w-full mb-4">
+                    <option value="1">FC VOID vs Raja Club — 15/03/2025</option>
+                    <option value="2">FC VOID vs Wydad AC — 22/03/2025</option>
+                    <option value="3">FC VOID vs AS FAR — 05/04/2025</option>
+                </select>
+
+                <button type="submit" class="bg-green-600 text-white p-2 rounded w-full">
+                    Réserver
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-900 text-gray-200 text-center py-4 mt-10">
+        <p>© 2025 FC VOID — Tous droits réservés</p>
+    </footer>
+
+    <script>
+        const btn = document.getElementById("menu-btn");
+        const menu = document.getElementById("menu");
+
+        btn.addEventListener("click", () => {
+            menu.classList.toggle("hidden");
+        });
+    </script>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
